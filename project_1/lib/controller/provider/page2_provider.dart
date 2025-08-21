@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:project_1/controller/api_manager.dart';
-import 'package:project_1/model/weather_model';
+import 'package:project_1/model/weather_model.dart';
+
+// import 'package:project_1/model/weather_model';
 
 class Page2Provider extends ChangeNotifier {
   WeatherModel? weatherdata;
